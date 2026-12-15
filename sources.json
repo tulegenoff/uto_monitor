@@ -1,0 +1,602 @@
+{
+  "sources": [
+    {
+      "name": "ҰТО (testcenter.kz)",
+      "url": "https://testcenter.kz/",
+      "type": "html"
+    },
+    {
+      "name": "ҒЖБМ (KK)",
+      "url": "https://www.gov.kz/memleket/entities/sci/press/news?lang=kk",
+      "type": "html"
+    },
+    {
+      "name": "ҒЖБМ (RU)",
+      "url": "https://www.gov.kz/memleket/entities/sci/press/news?lang=ru",
+      "type": "html"
+    },
+    {
+      "name": "Оқу-ағарту министрлігі (KK)",
+      "url": "https://www.gov.kz/memleket/entities/edu/press/news?lang=kk",
+      "type": "html"
+    },
+    {
+      "name": "Оқу-ағарту министрлігі (RU)",
+      "url": "https://www.gov.kz/memleket/entities/edu/press/news?lang=ru",
+      "type": "html"
+    },
+    {
+      "name": "Үкімет (primeminister.kz)",
+      "url": "https://primeminister.kz/kz/news",
+      "type": "html"
+    },
+    {
+      "name": "ОКҚ (ortcom.kz)",
+      "url": "https://ortcom.kz/kk/novosti",
+      "type": "html"
+    },
+    {
+      "name": "Білімді ел",
+      "url": "https://bilimdinews.kz/",
+      "type": "html"
+    },
+    {
+      "name": "Qazaqstan Tarihy",
+      "url": "https://e-history.kz/kz/news",
+      "type": "html"
+    },
+    {
+      "name": "Daryn.kz",
+      "url": "https://daryn.kz/",
+      "type": "html"
+    },
+    {
+      "name": "Bilimland",
+      "url": "https://bilimland.kz/",
+      "type": "html"
+    },
+    {
+      "name": "Караван (KK)",
+      "url": "https://kaz.caravan.kz/zhangalyqtar/",
+      "type": "html"
+    },
+    {
+      "name": "Караван (RU)",
+      "url": "https://www.caravan.kz/news/",
+      "type": "html"
+    },
+    {
+      "name": "Kazinform",
+      "url": "https://www.inform.kz/",
+      "type": "html"
+    },
+    {
+      "name": "Tengrinews (KK)",
+      "url": "https://kaz.tengrinews.kz/",
+      "type": "html"
+    },
+    {
+      "name": "Tengrinews (RU)",
+      "url": "https://tengrinews.kz/",
+      "type": "html"
+    },
+    {
+      "name": "Zakon.kz",
+      "url": "https://www.zakon.kz/",
+      "type": "html"
+    },
+    {
+      "name": "Nur.kz (KK)",
+      "url": "https://kaz.nur.kz/",
+      "type": "html"
+    },
+    {
+      "name": "Nur.kz (RU)",
+      "url": "https://www.nur.kz/",
+      "type": "html"
+    },
+    {
+      "name": "Sputnik Қазақстан",
+      "url": "https://sputnik.kz/",
+      "type": "html"
+    },
+    {
+      "name": "Informburo",
+      "url": "https://informburo.kz/",
+      "type": "html"
+    },
+    {
+      "name": "КазТАГ",
+      "url": "https://kaztag.kz/ru/",
+      "type": "html"
+    },
+    {
+      "name": "Interfax.kz",
+      "url": "https://interfax.kz/",
+      "type": "html"
+    },
+    {
+      "name": "DKNews",
+      "url": "https://dknews.kz/",
+      "type": "html"
+    },
+    {
+      "name": "BES.media",
+      "url": "https://bes.media/",
+      "type": "html"
+    },
+    {
+      "name": "CentralMedia24",
+      "url": "https://centralmedia24.kz/",
+      "type": "html"
+    },
+    {
+      "name": "Егемен Қазақстан",
+      "url": "https://egemen.kz/",
+      "type": "html"
+    },
+    {
+      "name": "Казахстанская правда",
+      "url": "https://kazpravda.kz/",
+      "type": "html"
+    },
+    {
+      "name": "Айқын",
+      "url": "https://aikyn.kz/",
+      "type": "html"
+    },
+    {
+      "name": "Жас Алаш",
+      "url": "https://zhasalash.kz/",
+      "type": "html"
+    },
+    {
+      "name": "Қазақ әдебиеті",
+      "url": "https://qazaqadebieti.kz/",
+      "type": "html"
+    },
+    {
+      "name": "Литер",
+      "url": "https://liter.kz/",
+      "type": "html"
+    },
+    {
+      "name": "Қазақстан заман",
+      "url": "http://kazakhstanzaman.kz/",
+      "type": "html"
+    },
+    {
+      "name": "Stan.kz",
+      "url": "https://stan.kz/",
+      "type": "html"
+    },
+    {
+      "name": "Massaget.kz",
+      "url": "https://massaget.kz/",
+      "type": "html"
+    },
+    {
+      "name": "Azattyq Ruhy",
+      "url": "https://azattyq-ruhy.kz/",
+      "type": "html"
+    },
+    {
+      "name": "Ulysmedia.kz",
+      "url": "https://ulysmedia.kz/",
+      "type": "html"
+    },
+    {
+      "name": "Qaz365.kz",
+      "url": "https://qaz365.kz/",
+      "type": "html"
+    },
+    {
+      "name": "Baribar.kz",
+      "url": "https://baribar.kz/",
+      "type": "html"
+    },
+    {
+      "name": "Newsroom.kz",
+      "url": "https://newsroom.kz/",
+      "type": "html"
+    },
+    {
+      "name": "Nege.kz",
+      "url": "https://nege.kz/",
+      "type": "html"
+    },
+    {
+      "name": "Malim.kz",
+      "url": "https://malim.kz/",
+      "type": "html"
+    },
+    {
+      "name": "Qamshy.kz",
+      "url": "https://qamshy.kz/",
+      "type": "html"
+    },
+    {
+      "name": "Alashorda.kz",
+      "url": "https://alashorda.kz/",
+      "type": "html"
+    },
+    {
+      "name": "Basnews.kz",
+      "url": "https://basnews.kz/",
+      "type": "html"
+    },
+    {
+      "name": "Toppress.kz",
+      "url": "https://toppress.kz/",
+      "type": "html"
+    },
+    {
+      "name": "Newtimes.kz",
+      "url": "https://newtimes.kz/",
+      "type": "html"
+    },
+    {
+      "name": "Bugin.kz",
+      "url": "https://bugin.kz/",
+      "type": "html"
+    },
+    {
+      "name": "Arasha.kz",
+      "url": "https://arasha.kz/",
+      "type": "html"
+    },
+    {
+      "name": "ArbatMedia",
+      "url": "https://arbatmedia.kz/",
+      "type": "html"
+    },
+    {
+      "name": "El.kz",
+      "url": "https://el.kz/",
+      "type": "html"
+    },
+    {
+      "name": "Qazaq Uni",
+      "url": "https://qazaquni.kz/",
+      "type": "html"
+    },
+    {
+      "name": "Qaznews.kz",
+      "url": "https://qaznews.kz/",
+      "type": "html"
+    },
+    {
+      "name": "Total.kz",
+      "url": "https://total.kz/",
+      "type": "html"
+    },
+    {
+      "name": "ErtenMedia",
+      "url": "https://ertenmedia.kz/",
+      "type": "html"
+    },
+    {
+      "name": "Время (time.kz)",
+      "url": "https://time.kz/",
+      "type": "html"
+    },
+    {
+      "name": "Комсомольская правда (KZ)",
+      "url": "https://www.kp.kz/",
+      "type": "html"
+    },
+    {
+      "name": "КСТ Новости (kstnews.kz)",
+      "url": "https://kstnews.kz/",
+      "type": "html"
+    },
+    {
+      "name": "Наша Газета (ng.kz)",
+      "url": "https://ng.kz/",
+      "type": "html"
+    },
+    {
+      "name": "Baq.kz",
+      "url": "https://baq.kz/",
+      "type": "html"
+    },
+    {
+      "name": "Turkystan.kz",
+      "url": "https://turkystan.kz/",
+      "type": "html"
+    },
+    {
+      "name": "Abai.kz",
+      "url": "https://abai.kz/",
+      "type": "html"
+    },
+    {
+      "name": "Азаттық (azattyq.org)",
+      "url": "https://www.azattyq.org/",
+      "type": "html"
+    },
+    {
+      "name": "Ақ Жайық (azh.kz)",
+      "url": "https://azh.kz/ru",
+      "type": "html"
+    },
+    {
+      "name": "Мой город (mgorod.kz)",
+      "url": "https://mgorod.kz/",
+      "type": "html"
+    },
+    {
+      "name": "Диапазон (diapazon.kz)",
+      "url": "https://diapazon.kz/",
+      "type": "html"
+    },
+    {
+      "name": "Lada.kz",
+      "url": "https://www.lada.kz/",
+      "type": "html"
+    },
+    {
+      "name": "Oinet.kz",
+      "url": "https://oinet.kz/",
+      "type": "html"
+    },
+    {
+      "name": "Ernur.kz",
+      "url": "https://ernur.kz/",
+      "type": "html"
+    },
+    {
+      "name": "Pavlodarnews.kz",
+      "url": "https://pavlodarnews.kz/",
+      "type": "html"
+    },
+    {
+      "name": "Kostanaytany.kz",
+      "url": "https://kostanaytany.kz/",
+      "type": "html"
+    },
+    {
+      "name": "Kokshe.kz",
+      "url": "https://kokshe.kz/",
+      "type": "html"
+    },
+    {
+      "name": "InAlmaty.kz",
+      "url": "https://www.inalmaty.kz/",
+      "type": "html"
+    },
+    {
+      "name": "InAstana.kz",
+      "url": "https://www.inastana.kz/",
+      "type": "html"
+    },
+    {
+      "name": "InShymkent.kz",
+      "url": "https://www.inshymkent.kz/",
+      "type": "html"
+    },
+    {
+      "name": "Atyrau.kz",
+      "url": "https://atyrau.kz/",
+      "type": "html"
+    },
+    {
+      "name": "CaspianLife.kz",
+      "url": "https://caspianlife.kz/",
+      "type": "html"
+    },
+    {
+      "name": "Qonaev.info",
+      "url": "https://qonaev.info/",
+      "type": "html"
+    },
+    {
+      "name": "Forbes Kazakhstan",
+      "url": "https://forbes.kz/",
+      "type": "html"
+    },
+    {
+      "name": "Kursiv Media",
+      "url": "https://kz.kursiv.media/",
+      "type": "html"
+    },
+    {
+      "name": "Власть (vlast.kz)",
+      "url": "https://vlast.kz/",
+      "type": "html"
+    },
+    {
+      "name": "Ratel.kz",
+      "url": "https://ratel.kz/",
+      "type": "html"
+    },
+    {
+      "name": "Orda.kz",
+      "url": "https://orda.kz/",
+      "type": "html"
+    },
+    {
+      "name": "Inbusiness.kz",
+      "url": "https://inbusiness.kz/ru",
+      "type": "html"
+    },
+    {
+      "name": "Atameken Business",
+      "url": "https://atameken.kz/",
+      "type": "html"
+    },
+    {
+      "name": "Exclusive.kz",
+      "url": "https://exclusive.kz/",
+      "type": "html"
+    },
+    {
+      "name": "The Steppe",
+      "url": "https://the-steppe.com/",
+      "type": "html"
+    },
+    {
+      "name": "Profit.kz",
+      "url": "https://profit.kz/",
+      "type": "html"
+    },
+    {
+      "name": "Bizmedia.kz",
+      "url": "https://bizmedia.kz/",
+      "type": "html"
+    },
+    {
+      "name": "Хабар",
+      "url": "https://khabar.kz/kk",
+      "type": "html"
+    },
+    {
+      "name": "Қазақстан ТВ",
+      "url": "https://qazaqstan.tv/",
+      "type": "html"
+    },
+    {
+      "name": "КТК",
+      "url": "https://www.ktk.kz/",
+      "type": "html"
+    },
+    {
+      "name": "24KZ",
+      "url": "https://24.kz/ru",
+      "type": "html"
+    },
+    {
+      "name": "31 арна",
+      "url": "https://31.kz/kz",
+      "type": "html"
+    },
+    {
+      "name": "Almaty.tv",
+      "url": "https://almaty.tv/",
+      "type": "html"
+    },
+    {
+      "name": "1 канал Евразия",
+      "url": "https://1tv.kz/",
+      "type": "html"
+    },
+    {
+      "name": "7 канал",
+      "url": "https://tv7.kz/ru/",
+      "type": "html"
+    },
+    {
+      "name": "НТК",
+      "url": "https://www.ntk.kz/",
+      "type": "html"
+    },
+    {
+      "name": "Астана телеарнасы",
+      "url": "https://astanatv.kz/ru/",
+      "type": "html"
+    },
+    {
+      "name": "Jibek Joly",
+      "url": "https://jibekjoly.kz/",
+      "type": "html"
+    },
+    {
+      "name": "Abai TV",
+      "url": "https://abaitv.kz/kz",
+      "type": "html"
+    },
+    {
+      "name": "Otyrar.kz",
+      "url": "https://otyrar.kz/",
+      "type": "html"
+    },
+    {
+      "name": "Aigak.kz",
+      "url": "https://aigak.kz/",
+      "type": "html"
+    },
+    {
+      "name": "Elarna",
+      "url": "https://elarna.kz/ru",
+      "type": "html"
+    },
+    {
+      "name": "МИР 24",
+      "url": "https://mir24.tv/",
+      "type": "html"
+    },
+    {
+      "name": "Google News: ҰБТ / ҰТО (KK)",
+      "query": "(ҰТО OR \"Ұлттық тестілеу\" OR ҰБТ OR \"Қазтест\") when:2d",
+      "lang": "kk",
+      "type": "google_rss"
+    },
+    {
+      "name": "Google News: ЕНТ / НЦТ (RU)",
+      "query": "(НЦТ OR \"Национальный центр тестирования\" OR ЕНТ OR \"Казтест\") when:2d",
+      "lang": "ru",
+      "type": "google_rss"
+    },
+    {
+      "name": "Google News: Қоғамдық БАҚ тобы 1",
+      "query": "(ҰТО OR ҰБТ OR ЕНТ OR НЦТ) (site:interfax.kz OR site:dknews.kz OR site:bes.media OR site:centralmedia24.kz OR site:kazakhstanzaman.kz OR site:newsroom.kz OR site:alashorda.kz OR site:basnews.kz OR site:toppress.kz OR site:newtimes.kz OR site:bugin.kz OR site:arasha.kz OR site:arbatmedia.kz) when:2d",
+      "lang": "kk",
+      "type": "google_rss"
+    },
+    {
+      "name": "Google News: Қоғамдық және Аймақтық БАҚ тобы 2",
+      "query": "(ҰТО OR ҰБТ OR ЕНТ OR НЦТ) (site:qazaquni.kz OR site:qaznews.kz OR site:total.kz OR site:ertenmedia.kz OR site:time.kz OR site:kp.kz OR site:kstnews.kz OR site:ng.kz OR site:azattyq.org OR site:azh.kz OR site:mgorod.kz OR site:diapazon.kz OR site:lada.kz OR site:oinet.kz) when:2d",
+      "lang": "ru",
+      "type": "google_rss"
+    },
+    {
+      "name": "Google News: Аймақтық және Іскерлік БАҚ тобы 3",
+      "query": "(ҰТО OR ҰБТ OR ЕНТ OR НЦТ) (site:ernur.kz OR site:pavlodarnews.kz OR site:kostanaytany.kz OR site:kokshe.kz OR site:inalmaty.kz OR site:inastana.kz OR site:inshymkent.kz OR site:caspianlife.kz OR site:qonaev.info OR site:forbes.kz OR site:kz.kursiv.media OR site:vlast.kz OR site:ratel.kz OR site:atameken.kz OR site:exclusive.kz OR site:the-steppe.com OR site:profit.kz OR site:bizmedia.kz) when:2d",
+      "lang": "ru",
+      "type": "google_rss"
+    },
+    {
+      "name": "Google News: Телеарналар тобы 4",
+      "query": "(ҰТО OR ҰБТ OR ЕНТ OR НЦТ) (site:31.kz OR site:almaty.tv OR site:1tv.kz OR site:tv7.kz OR site:ntk.kz OR site:astanatv.kz OR site:jibekjoly.kz OR site:abaitv.kz OR site:otyrar.kz OR site:aigak.kz OR site:elarna.kz OR site:mir24.tv) when:2d",
+      "lang": "kk",
+      "type": "google_rss"
+    }
+  ],
+  "stop_url_parts": [
+    "/auth",
+    "/login",
+    "/cabinet",
+    "/profile",
+    "/policy",
+    "/privacy",
+    "/terms",
+    "/contacts",
+    "/accessibility",
+    "/about",
+    "/catalog/",
+    "/tag/",
+    "/tags/",
+    "/author/",
+    "/authors/",
+    "/search",
+    "/category/",
+    "/rubric/",
+    "/video/",
+    "/photo/",
+    "/history-of-kazakhstan/",
+    "/history/",
+    "/news/show/5000",
+    "special.zakon.kz",
+    "/how_",
+    "youtube.com/watch",
+    "youtu.be/",
+    ".pdf",
+    ".doc",
+    ".docx",
+    ".xls",
+    ".xlsx",
+    ".jpg",
+    ".png",
+    ".zip"
+  ]
+}

@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.DS_Store
+# Test pages for tests/snapshot.py (about 12 MB); re-create with tests/collect_fixtures.py
+tests/fixtures/
+
+# Local secrets and local test data
+.env
+local_test/

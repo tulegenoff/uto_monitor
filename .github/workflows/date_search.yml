@@ -1,0 +1,77 @@
+name: UTO News Bot
+
+on:
+  schedule:
+    - cron: "0 * * * *"
+  workflow_dispatch:
+    inputs:
+      hours:
+        description: "Соңғы неше сағатты тексеру (әдепкі: 24)"
+        required: false
+        default: "24"
+      date:
+        description: "Нақты күн (YYYY-MM-DD, бос болса hours қолданылады)"
+        required: false
+        default: ""
+      keyword:
+        description: "Қосымша кілт сөз сүзгісі"
+        required: false
+        default: ""
+      site:
+        description: "Сайт домені бойынша сүзгі"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Check Python syntax
+        run: python -m compileall -q date_search.py uto_monitor
+
+      - name: Run bot
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          # Қолмен енгізілген мәндер env арқылы беріледі: тырнақшалар дұрыс сақталады
+          # және мән скрипт ретінде орындалмайды.
+          INPUT_HOURS: ${{ inputs.hours || '24' }}
+          INPUT_DATE: ${{ inputs.date }}
+          INPUT_KEYWORD: ${{ inputs.keyword }}
+          INPUT_SITE: ${{ inputs.site }}
+        run: |
+          ARGS=(--hours "$INPUT_HOURS")
+          if [ -n "$INPUT_DATE" ]; then ARGS+=(--date "$INPUT_DATE"); fi
+          if [ -n "$INPUT_KEYWORD" ]; then ARGS+=(--keyword "$INPUT_KEYWORD"); fi
+          if [ -n "$INPUT_SITE" ]; then ARGS+=(--site "$INPUT_SITE"); fi
+          python date_search.py "${ARGS[@]}"
+
+      - name: Save sent_news.json, news_data.json and checked_urls.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          [ -f sent_news.json ] && git add sent_news.json || true
+          [ -f news_data.json ] && git add news_data.json || true
+          [ -f checked_urls.json ] && git add checked_urls.json || true
+          if git diff --staged --quiet; then
+            echo "JSON файлдары бойынша жаңа өзгеріс жоқ."
+          else
+            git commit -m "chore: update news monitoring data"
+            git push
+          fi
